@@ -1,0 +1,6 @@
+The app has three panels — an Add Expense form (top-left), an Expense Log (bottom-left), and a Monthly Summary (right side).
+
+Add Expense — fill in description, amount (₹), category from a dropdown, and date (defaults to today). Press Enter or click the button.
+Expense Log — sortable, color-coded by category. Filter by category and/or by month using the two dropdowns. Select a row and hit "Delete Selected" to remove it.
+Monthly Summary — pick any month to see total spent, plus a per-category breakdown with mini progress bars showing each category's share.
+Persistence — all data is saved to expenses.json in the same folder, so nothing is lost when you close the window.
